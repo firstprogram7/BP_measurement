@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="main-container">
+        <h1>BP Measurement</h1>
+        <p class="subtitle">Enter your reading to check your BP status</p>
+        <form>
+          <div class="input-group">
+            <label for="high">Systolic <span>(Top / mm Hg)</span></label>
+            <input type="number" name="high" id="high" required placeholder="e.g. 120" />
+          </div>
+          <div class="input-group">
+            <label for="low">Diastolic <span>(Bottom / mm Hg)</span></label>
+            <input type="number" name="low" id="low" required placeholder="e.g. 80" />
+          </div>
+          <button type="submit" id="submit-btn">Get Result</button>
+          <button type="button" id="reset-btn">Reset</button>
+        </form>
+      </div>
+      <div id="modal" class="modal-container">
+        <div class="result-container">
+          <h2>Result:</h2>
+          <h3 class="result">Your result</h3>
+          <button type="button" id="clear-btn">Done</button>
+
+        </div>
+      </div>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
