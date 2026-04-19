@@ -85,18 +85,20 @@ button:hover{
   display: none;
   position: fixed;
   z-index: 100;
-  top: 30vh;
+  top: 40vh;
   background-color: var(--normal-color);
   text-align: center;
-  padding: 2.5rem;
+  padding: 20px 30px;
   border-radius: 12px;
   color: var(--primary-color);
   width: 100%;
-  max-width: 300px;
+  max-width: 304px;
+  margin: 0 auto;
 }
 .modal-container.active{
   display: block;
 }
+
 
 .result{
   margin: 1rem 0;
